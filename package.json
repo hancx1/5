@@ -1,0 +1,12 @@
+{
+  "name": "recipe-collection-h5",
+  "version": "1.0.0",
+  "description": "移动端 H5 应用：菜谱收藏（美食菜谱收藏与管理）",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "allen_zhang",
+  "license": "MIT"
+}
